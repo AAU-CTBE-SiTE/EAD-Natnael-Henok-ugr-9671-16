@@ -1,0 +1,16 @@
+### Which ChatModel did Spring Boot create?
+GET http://localhost:8080/api/ai/info
+
+### ChatClient-backed service (GET)
+GET http://localhost:8080/api/ai/chat?message=Why is the sky blue?
+
+### ChatClient-backed service (POST with JSON)
+POST http://localhost:8080/api/ai/chat
+Content-Type: application/json
+
+{
+  "message": "Explain dependency injection in two sentences."
+}
+
+### ChatModel directly (no ChatClient)
+GET http://localhost:8080/api/ai/chat-model?message=Say hello in three languages
